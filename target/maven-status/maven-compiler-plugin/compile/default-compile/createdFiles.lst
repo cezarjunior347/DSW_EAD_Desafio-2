@@ -1,0 +1,4 @@
+com\cezar\agenciaViagens\AgenciaViagensApplication.class
+com\cezar\agenciaViagens\controller\DestinoController.class
+com\cezar\agenciaViagens\model\Destino.class
+com\cezar\agenciaViagens\service\DestinoService.class
